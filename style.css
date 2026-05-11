@@ -1,0 +1,16 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#6185ab;
+}
+
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+section{
+    padding:20px;
+}
